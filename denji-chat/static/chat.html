@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d12">
+  <title>Conversa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="sakura">
+  <div class="scene"></div>
+
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="quem" id="quem"></div>
+
+  <div class="vazio hidden" id="vazio">Ninguém falou ainda…<br>abra o menu e escreva.</div>
+
+  <div class="pair">
+    <img src="/static/img/denji-reze.png" alt="Denji e Reze">
+    <div class="bubble b-zy empty" id="b-zy"></div>
+    <div class="bubble b-lyni flip empty" id="b-lyni"></div>
+  </div>
+
+  <div class="dock">
+    <button class="btn" id="proximo" type="button">Próximo</button>
+  </div>
+
+  <!-- janela do menu -->
+  <div class="overlay hidden" id="overlay">
+    <div class="card" id="cardMenu">
+      <h2>Menu</h2>
+      <button class="btn" id="btnEscrever" type="button">Escrever</button>
+      <button class="btn" id="btnTrocar" type="button">Trocar de pessoa</button>
+      <button class="btn fechar" id="btnFechar" type="button">Fechar</button>
+    </div>
+
+    <div class="card hidden" id="cardEscrever">
+      <h2>Escrever</h2>
+      <div class="lista" id="lista"></div>
+      <button class="btn fino" id="btnMais" type="button">+ Balão</button>
+      <button class="btn" id="btnEnviar" type="button">Enviar</button>
+      <button class="btn fechar" id="btnVoltar" type="button">Voltar</button>
+    </div>
+  </div>
+
+  <script src="/static/common.js"></script>
+  <script src="/static/chat.js"></script>
+</body>
+</html>
